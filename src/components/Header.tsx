@@ -13,7 +13,7 @@ export function Header() {
       <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo height={52} />
 
-        <nav className="hidden items-center gap-8 text-xs font-medium tracking-[0.18em] uppercase md:flex">
+        <nav className="hidden items-center gap-8 text-xs font-medium tracking-[0.18em] uppercase md:flex" aria-label="Primary">
           {nav.map((link) => (
             <Link key={link.href} href={link.href} className="transition hover:text-grey-light">
               {link.label}
@@ -46,7 +46,7 @@ export function Header() {
       </div>
 
       {open ? (
-        <nav className="border-t border-white/15 px-4 py-4 md:hidden">
+        <nav className="border-t border-white/15 px-4 py-4 md:hidden" aria-label="Mobile">
           <div className="flex flex-col gap-1">
             {nav.map((link) => (
               <Link

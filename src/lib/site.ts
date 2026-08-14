@@ -5,12 +5,34 @@ export const site = {
   phone: "+234 816 531 9849",
   phoneHref: "tel:+2348165319849",
   location: "FCT Abuja, Nigeria",
+  city: "Abuja",
+  region: "FCT",
+  country: "NG",
   website: "www.horizonelectricalglobal.com",
   websiteHref: "https://www.horizonelectricalglobal.com",
   instagram: "@horizonelectrical",
   instagramHref: "https://www.instagram.com/horizonelectrical",
   sectors: ["Residential", "Commercial", "Industrial"] as const,
+  description:
+    "Certified electrical and IT services in FCT Abuja, Nigeria — wiring, solar panels, inverters, CCTV, Wi-Fi, access control, and fault finding for residential, commercial, and industrial clients.",
+  keywords: [
+    "electrician Abuja",
+    "electrical contractor FCT",
+    "solar panel installation Nigeria",
+    "inverter installation Abuja",
+    "CCTV installation Abuja",
+    "Wi-Fi mesh installation",
+    "access control systems Nigeria",
+    "DB board upgrade Abuja",
+    "fault finding electrician",
+    "Horizon Electrical Global",
+  ],
 };
+
+export function pageUrl(path = "/") {
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  return new URL(normalized, site.websiteHref).toString();
+}
 
 export const services = [
   { n: "01", title: "Electrical Wiring", copy: "Residential & commercial installations" },

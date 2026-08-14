@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
+import { JsonLd, breadcrumbJsonLd } from "@/components/JsonLd";
 import { SiteImage } from "@/components/SiteImage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
-  description: `Request a quote from ${site.name} or call ${site.phone} for electrical, solar, CCTV, and IT services in ${site.location}.`,
+  title: "Contact Us — Request a Quote in Abuja",
+  description: `Call ${site.phone} or request a quote from ${site.name} for electrical, solar, CCTV, and IT services in ${site.location}.`,
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: `Contact ${site.name}`,
+    description: `Request a quote or call ${site.phone} for electrical and IT work in Abuja.`,
+    url: "/contact",
+  },
 };
 
 const terms = [
@@ -18,9 +25,15 @@ const terms = [
 export default function ContactPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Contact Us", path: "/contact" },
+        ])}
+      />
       <section className="relative overflow-hidden text-white">
         <div className="absolute inset-0">
-          <SiteImage src="/powerlines.jpg" alt="" sizes="100vw" />
+          <SiteImage src="/powerlines.jpg" alt="Electrical transmission lines serving the power grid" sizes="100vw" />
         </div>
         <div className="absolute inset-0 bg-black/75" />
         <div className="relative z-10 mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">

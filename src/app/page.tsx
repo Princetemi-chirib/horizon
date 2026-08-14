@@ -1,6 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteImage } from "@/components/SiteImage";
 import { serviceCategories, services, site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: `Electrician in Abuja | Solar, CCTV & IT | ${site.name}`,
+  },
+  description: site.description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: `Electrician in Abuja | Solar, CCTV & IT | ${site.name}`,
+    description: site.description,
+    url: "/",
+    type: "website",
+  },
+};
 
 export default function HomePage() {
   return (
@@ -166,7 +181,7 @@ export default function HomePage() {
 
       <section className="relative overflow-hidden text-white">
         <div className="absolute inset-0">
-          <SiteImage src="/plant.jpg" alt="" sizes="100vw" />
+          <SiteImage src="/plant.jpg" alt="Industrial electrical switchgear and power plant" sizes="100vw" />
         </div>
         <div className="absolute inset-0 bg-black/75" />
         <div className="relative z-10 mx-auto flex max-w-6xl flex-col gap-6 px-4 py-16 sm:px-6 md:flex-row md:items-center md:justify-between">

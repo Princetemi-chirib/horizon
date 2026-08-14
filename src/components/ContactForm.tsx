@@ -31,22 +31,22 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="border border-black bg-white p-6 sm:p-8">
+    <form onSubmit={onSubmit} className="border border-black bg-white p-6 sm:p-8" aria-label="Request a quote">
       <p className="text-[11px] tracking-[0.2em] uppercase text-grey">Request a quote</p>
       <h2 className="mt-2 font-display text-2xl font-semibold uppercase">Tell us what you need</h2>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <label className="text-xs font-semibold tracking-[0.12em] uppercase">
           Name
-          <input required name="name" className={fieldClass} />
+          <input required name="name" autoComplete="name" className={fieldClass} />
         </label>
         <label className="text-xs font-semibold tracking-[0.12em] uppercase">
           Phone
-          <input required name="phone" type="tel" className={fieldClass} />
+          <input required name="phone" type="tel" autoComplete="tel" className={fieldClass} />
         </label>
       </div>
       <label className="mt-4 block text-xs font-semibold tracking-[0.12em] uppercase">
         Email
-        <input required name="email" type="email" className={fieldClass} />
+        <input required name="email" type="email" autoComplete="email" className={fieldClass} />
       </label>
       <label className="mt-4 block text-xs font-semibold tracking-[0.12em] uppercase">
         Service

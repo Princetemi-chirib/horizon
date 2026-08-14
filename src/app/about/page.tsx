@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { JsonLd, breadcrumbJsonLd } from "@/components/JsonLd";
 import { Logo } from "@/components/Logo";
 import { SiteImage } from "@/components/SiteImage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About Us — Electricians in FCT Abuja",
   description:
-    "Horizon Electrical Global Ltd. is a certified electrical and IT services company serving residential, commercial, and industrial clients across Nigeria.",
+    "Learn about Horizon Electrical Global Ltd., a certified electrical and IT contractor serving residential, commercial, and industrial clients across Nigeria from FCT Abuja.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: `About ${site.name}`,
+    description:
+      "Certified electrical and IT services company in FCT Abuja, Nigeria — solar, CCTV, networking, and wiring.",
+    url: "/about",
+  },
 };
 
 const pillars = [
@@ -32,6 +40,12 @@ const pillars = [
 export default function AboutPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "About Us", path: "/about" },
+        ])}
+      />
       <div className="lg:grid lg:min-h-[calc(100vh-4.5rem)] lg:grid-cols-2">
         <section className="relative flex min-h-[420px] flex-col justify-between overflow-hidden px-4 py-12 text-white sm:px-8 lg:min-h-full lg:px-12 lg:py-16">
           <SiteImage src="/plant.jpg" alt="Electrical plant serving industrial power infrastructure" sizes="50vw" />

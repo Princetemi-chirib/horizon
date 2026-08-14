@@ -13,6 +13,7 @@ export function Footer() {
           </p>
         </div>
         <div>
+          <nav aria-label="Footer">
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-grey-light">Navigate</p>
           <div className="mt-4 flex flex-col gap-3 text-sm tracking-[0.12em] uppercase">
             {nav.map((link) => (
@@ -21,10 +22,11 @@ export function Footer() {
               </Link>
             ))}
           </div>
+          </nav>
         </div>
         <div>
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-grey-light">Contact</p>
-          <div className="mt-4 space-y-3 text-sm">
+          <address className="mt-4 space-y-3 text-sm not-italic">
             <p>{site.location}</p>
             <a href={site.phoneHref} className="block hover:text-grey-light">
               {site.phone}
@@ -35,7 +37,7 @@ export function Footer() {
             <a href={site.instagramHref} className="block hover:text-grey-light">
               {site.instagram}
             </a>
-          </div>
+          </address>
         </div>
       </div>
       <div className="border-t border-white/15">
