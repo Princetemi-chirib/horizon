@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-grey: #6b6b6b;
+  --color-grey-light: #9a9a9a;
+  --color-line: #e5e5e5;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #000000;
+  color: #ffffff;
+}
+
+.circuit-bg {
+  background-color: #000000;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none'%3E%3Cpath d='M20 40H80V20H140M80 40V100H40V160M140 20V80H200V140H160M160 140V200H220M40 160H100V220' stroke='%23ffffff' stroke-opacity='0.09' stroke-width='1'/%3E%3Ccircle cx='80' cy='40' r='2.5' fill='%23ffffff' fill-opacity='0.16'/%3E%3Ccircle cx='140' cy='20' r='2.5' fill='%23ffffff' fill-opacity='0.16'/%3E%3Ccircle cx='40' cy='160' r='2.5' fill='%23ffffff' fill-opacity='0.16'/%3E%3Ccircle cx='160' cy='140' r='2.5' fill='%23ffffff' fill-opacity='0.16'/%3E%3Ccircle cx='220' cy='200' r='2.5' fill='%23ffffff' fill-opacity='0.16'/%3E%3C/svg%3E");
+}
+
+.title-block {
+  position: relative;
+  display: inline-block;
+  background: #ffffff;
+  color: #000000;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+
+@media (min-width: 640px) {
+  .title-block {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 28px 100%, 0 calc(100% - 28px));
+  }
+}
