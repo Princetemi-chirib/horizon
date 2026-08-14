@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
+import { SiteImage } from "@/components/SiteImage";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -17,8 +18,12 @@ const terms = [
 export default function ContactPage() {
   return (
     <>
-      <section className="circuit-bg px-4 py-12 text-white sm:px-6 sm:py-16">
-        <div className="mx-auto max-w-6xl">
+      <section className="relative overflow-hidden text-white">
+        <div className="absolute inset-0">
+          <SiteImage src="/powerlines.jpg" alt="" sizes="100vw" />
+        </div>
+        <div className="absolute inset-0 bg-black/75" />
+        <div className="relative z-10 mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
           <p className="text-[11px] tracking-[0.28em] uppercase text-grey-light">Get in touch</p>
           <div className="title-block mt-4 px-5 py-3 sm:px-8 sm:py-4">
             <h1 className="font-display text-4xl font-semibold tracking-tight uppercase sm:text-6xl">Contact Us</h1>
@@ -28,6 +33,9 @@ export default function ContactPage() {
 
       <section className="mx-auto grid max-w-6xl gap-12 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-2">
         <div>
+          <div className="relative mb-8 aspect-[16/9] overflow-hidden border border-black">
+            <SiteImage src="/roof.jpg" alt="Solar installation in progress" sizes="50vw" />
+          </div>
           <p className="text-[11px] tracking-[0.22em] uppercase text-grey">{site.name}</p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight uppercase sm:text-4xl">
             Tell us what needs power.
