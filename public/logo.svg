@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 280" fill="none" aria-hidden="true">
+  <circle cx="110" cy="86" r="62" stroke="currentColor" stroke-width="2.2"/>
+  <circle cx="110" cy="86" r="58" stroke="currentColor" stroke-width="0.6" stroke-dasharray="1.4 2.2" opacity="0.7"/>
+  <path d="M52 70H92" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M52 82H88L104 66" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 94H90L118 72" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 106H92L112 90" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 66H132" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M118 72V58" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M112 90H146" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M90 94V124" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="132" cy="66" r="3.2" fill="currentColor"/>
+  <circle cx="118" cy="58" r="3.2" fill="currentColor"/>
+  <circle cx="146" cy="90" r="3.2" fill="currentColor"/>
+  <circle cx="90" cy="124" r="3.2" fill="currentColor"/>
+  <circle cx="104" cy="66" r="2.2" fill="currentColor"/>
+  <text x="110" y="188" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="7">HORIZON</text>
+  <text x="110" y="214" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" letter-spacing="6">ELECTRICAL</text>
+</svg>
